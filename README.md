@@ -1,4 +1,4 @@
-<img src="./banner.svg" width="100%" alt="Cesar Garcia. ERP, SaaS y automatización. Grafo de git con las ramas erp, saas, bpa y jira unidas a main, que termina en una cerveza.">
+<img src="./banner.jpg" width="100%" alt="Cesar Garcia. ERP, SaaS y automatización. A la izquierda, el monte Fuji nevado; a la derecha, un Nissan Silvia morado y rosa frente a un taller.">
 
 Hola, soy Cesar, dev en Lima. Construyo ERP, SaaS y automatizaciones: el software que usa una empresa para pedir, aprobar, comprar y saber en qué va cada cosa.
 
